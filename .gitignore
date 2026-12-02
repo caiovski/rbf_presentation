@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambientes virtuais e temporarios
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
